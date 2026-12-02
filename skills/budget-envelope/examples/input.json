@@ -1,0 +1,22 @@
+{
+  "envelopes": [
+    {
+      "category": "food",
+      "cap": 80
+    },
+    {
+      "category": "transit",
+      "cap": 30
+    }
+  ],
+  "spends": [
+    {
+      "category": "food",
+      "amount": 40
+    },
+    {
+      "category": "transit",
+      "amount": 12
+    }
+  ]
+}
